@@ -28,6 +28,12 @@ Banksia.spinulosa(Birthday Candles){Hairpin Banksia}
 
 This project will include parsers for the syntax in both Python and C.
 
+## Validation
+
+Every push and pull request runs the `Validate plant syntax` GitHub Actions workflow (`.github/workflows/validate-syntax.yml`). It runs the parser tests in `tests/` and then `scripts/validate-syntax.py`, which checks every record in `data/` against [`SYNTAX.md`](SYNTAX.md): the record must parse, be in canonical form, match the genus file it is in, and appear only once. Problems are annotated against the offending line in the pull request. A common name that only repeats the genus is reported as a warning.
+
+Run the same checks locally with `make test validate`.
+
 ## Repository Layout
 
 Australian plants are stored in `data/`, grouped first by family and then by genus. Each family has its own directory, for example `data/Proteaceae/`, and each genus has its own text file named `{GENUS}.txt` inside the family directory, for example `data/Proteaceae/Banksia.txt` and `data/Proteaceae/Grevillea.txt`.
