@@ -86,7 +86,7 @@ Banksia.hewardiana
 Banksia.hiemalis
 Banksia.hirta
 Banksia.hookeriana{Hooker's Banksia}
-Banksia.hookeriana(Waite Orange)
+Banksia[hookeriana|prionotes](Waite Orange)
 Banksia.horrida{Prickly Dryandra}
 Banksia.idiogenes
 Banksia.ilicifolia{Holly-Leaved Banksia}
@@ -195,7 +195,7 @@ Banksia.violacea{Violet Banksia}
 Banksia.viscida
 Banksia.wonganensis
 Banksia.xylothemelia
-Banksia[](Yellow Wing)
+Banksia[(Carnarvon Gold)|(Giant Candles)](Yellow Wing)
 Banksia.zygocephala
 Banksia.verticiliata
 Banksia.armata:var.armata
@@ -297,15 +297,15 @@ Banksia[](Purple Pygmy)
 Banksia[](Port Wine)
 Banksia[](St Pauls)
 Banksia[](Creamed Honey)
-Banksia[](Carnarvon Gold)
+Banksia.spinulosa(Carnarvon Gold)
 Banksia[](Coastal Candles)
 Banksia[](Golden Cascade)
 Banksia[](Schnapper Point)
 Banksia[](Christmas Candles)
 Banksia[](Ruby Clusters)
 Banksia[](Scarlet Honey Possum)
-Banksia.spinulosa(Birthday Candles)
-Banksia.spinulosa(Cherry Candles)
+Banksia.spinulosa:var.spinulosa(Birthday Candles)
+Banksia[(Birthday Candles)](Cherry Candles)
 Banksia.spinulosa(Coastal Cushion)
 Banksia[spinulosa|collina](Stumpy Gold)
 Banksia.spinulosa(Dwarf Red)
