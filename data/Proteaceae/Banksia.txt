@@ -5,16 +5,16 @@ Banksia.aemula{Wallum Banksia}
 Banksia.alliacea
 Banksia.anatona{Cactus Dryandra}
 Banksia.aquilonia{Northern Banksia}
-Banksia.arborea{Yilgarn dryandra}
+Banksia.arborea{Yilgarn Dryandra}
 Banksia.arctotidis
 Banksia.armata{Prickly Dryandra}
-Banksia.ashbyi{Ashby's banksia}
+Banksia.ashbyi{Ashby's Banksia}
 Banksia.attenuata{Candlestick Banksia}
 Banksia.audax
 Banksia.aurantia{Orange Dryandra}
 Banksia.baueri{Woolly Banksia}
 Banksia.baxteri{Bird's-Nest Banksia}
-Banksia.bella{Wongan dryandra}
+Banksia.bella{Wongan Dryandra}
 Banksia.benthamiana
 Banksia.bipinnatifida
 Banksia.biterax
@@ -23,7 +23,7 @@ Banksia.borealis
 Banksia.brevidentata
 Banksia.brownii{Feather-Leaved Banksia}
 Banksia.brunnea
-Banksia.burdettii{Burdett's banksia}
+Banksia.burdettii{Burdett's Banksia}
 Banksia.caleyi{Red Lantern Banksia}
 Banksia.calophylla
 Banksia.candolleana{Propeller Banksia}
@@ -42,7 +42,7 @@ Banksia.comosa
 Banksia.concinna
 Banksia.conferta{Glasshouse Banksia}
 Banksia.corvijuga
-Banksia.croajingolensis{Gippsland banksia}
+Banksia.croajingolensis{Gippsland Banksia}
 Banksia.cuneata{Matchstick Banksia}
 Banksia.cunninghamii{Cunningham's Banksia}
 Banksia.cynaroides
@@ -98,9 +98,9 @@ Banksia.integrifolia(Sentinel)
 Banksia.ionthocarpa
 Banksia.kippistiana
 Banksia.laevigata{Tennis Ball Banksia}
-Banksia.lanata{Coomallo banksia}
+Banksia.lanata{Coomallo Banksia}
 Banksia.laricina{Rose Banksia}
-Banksia.lemanniana{Lemann's banksia}
+Banksia.lemanniana{Lemann's Banksia}
 Banksia.lepidorhiza
 Banksia.leptophylla{Slender-Leaved Banksia}
 Banksia.lindleyana{Porcupine Banksia}
@@ -109,15 +109,15 @@ Banksia.lullfitzii
 Banksia.marginata{Silver Banksia}
 Banksia.media{Southern Plains Banksia}
 Banksia.meganotia
-Banksia.meisneri{Meisner's banksia}
-Banksia.menziesii{Menzies' banksia}
+Banksia.meisneri{Meisner's Banksia}
+Banksia.menziesii{Menzies' Banksia}
 Banksia.menziesii(Menzies Dwarf)
 Banksia.micrantha
 Banksia.mimica{Summer Honeypot}
-Banksia.montana{Stirling Range dryandra}
+Banksia.montana{Stirling Range Dryandra}
 Banksia.mucronulata{Swordfish Dryandra}
 Banksia.nana{Dwarf Dryandra}
-Banksia.neoanglica{New England banksia}
+Banksia.neoanglica{New England Banksia}
 Banksia.nivea{Honeypot Dryandra}
 Banksia.nobilis
 Banksia.nutans{Nodding Banksia}
@@ -126,7 +126,7 @@ Banksia.obovata
 Banksia.obtusa
 Banksia.occidentalis{Red Swamp Banksia}
 Banksia.octotriginta
-Banksia.oligantha{Wagin banksia}
+Banksia.oligantha{Wagin Banksia}
 Banksia.oreophila{Western Mountain Banksia}
 Banksia.ornata{Desert Banksia}
 Banksia.pallida
@@ -159,7 +159,7 @@ Banksia.rosserae
 Banksia.rufa
 Banksia.rufistylis
 Banksia.saxicola{Rock Banksia}
-Banksia.scabrella{Burma Road banksia}
+Banksia.scabrella{Burma Road Banksia}
 Banksia.sceptrum{Sceptre Banksia}
 Banksia.sclerophylla
 Banksia.seminuda{River Banksia}
@@ -170,9 +170,10 @@ Banksia.serratuloides
 Banksia.sessilis{Parrot Bush}
 Banksia.shanklandiorum
 Banksia.shuttleworthiana
-Banksia.solandri{Stirling Range banksia}
+Banksia.solandri{Stirling Range Banksia}
 Banksia.speciosa{Showy Banksia}
 Banksia.sphaerocarpa{Fox Banksia}
+Banksia.spinulosa{Hairpin Banksia}
 Banksia.splendida
 Banksia.squarrosa
 Banksia.stenoprion
@@ -183,7 +184,7 @@ Banksia.subulata
 Banksia.telmatiaea{Swamp Fox Banksia}
 Banksia.tenuis
 Banksia.tortifolia
-Banksia.tricuspis{Lesueur banksia}
+Banksia.tricuspis{Lesueur Banksia}
 Banksia.tridentata
 Banksia.trifontinalis
 Banksia.undata
@@ -197,7 +198,6 @@ Banksia.wonganensis
 Banksia.xylothemelia
 Banksia[(Carnarvon Gold)|(Giant Candles)](Yellow Wing)
 Banksia.zygocephala
-Banksia.verticiliata
 Banksia.armata:var.armata
 Banksia.armata:var.ignicida
 Banksia.ashbyi:subsp.boreoscaia
@@ -311,7 +311,6 @@ Banksia[spinulosa|collina](Stumpy Gold)
 Banksia.spinulosa(Dwarf Red)
 Banksia[spinulosa|ericifolia](Bird Song)
 Banksia.spinulosa(Goldenlighthouse)
-Banksia.spinulosa{Hairpin Banksia}
 Banksia.spinulosa(Honey Pots)
 Banksia.spinulosa(Palerang Purple)
 Banksia.spinulosa:var.cunninghamii(Black Magic)
