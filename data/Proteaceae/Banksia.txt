@@ -27,16 +27,12 @@ Banksia.burdettii{Burdett's Banksia}
 Banksia.caleyi{Red Lantern Banksia}
 Banksia.calophylla
 Banksia.candolleana{Propeller Banksia}
-Banksia.canei(Celia Rosser)
 Banksia.canei{Mountain Banksia}
 Banksia.carlinoides{Pink Dryandra}
 Banksia.catoglypta
 Banksia.chamaephyton{Fishbone Banksia}
 Banksia.cirsioides
 Banksia.coccinea{Scarlet Banksia}
-Banksia.coccinea(Waite Crimson)
-Banksia.coccinea(Waite Flame)
-Banksia.collina{Hill Banksia}
 Banksia.columnaris
 Banksia.comosa
 Banksia.concinna
@@ -44,7 +40,6 @@ Banksia.conferta{Glasshouse Banksia}
 Banksia.corvijuga
 Banksia.croajingolensis{Gippsland Banksia}
 Banksia.cuneata{Matchstick Banksia}
-Banksia.cunninghamii{Cunningham's Banksia}
 Banksia.cynaroides
 Banksia.cypholoba
 Banksia.dallanneyi{Couch Honeypot}
@@ -58,15 +53,7 @@ Banksia.elderiana{Swordfish Banksia}
 Banksia.elegans{Elegant Banksia}
 Banksia.epica
 Banksia.epimicta
-Banksia.ericifolia(Bulli Baby)
-Banksia.ericifolia(Golden Girl)
 Banksia.ericifolia{Heath-Leaved Banksia}
-Banksia.ericifolia(Kanangra Gold)
-Banksia.ericifolia(Limelight)
-Banksia.ericifolia(Little Eric)
-Banksia.ericifolia(Red Rover)
-Banksia[ericifolia|spinulosa](Giant Candles)
-Banksia.ericifolia(White Candles)
 Banksia.erythrocephala
 Banksia.falcata{Prickly Dryandra}
 Banksia.fasciculata
@@ -86,15 +73,12 @@ Banksia.hewardiana
 Banksia.hiemalis
 Banksia.hirta
 Banksia.hookeriana{Hooker's Banksia}
-Banksia[hookeriana|prionotes](Waite Orange)
 Banksia.horrida{Prickly Dryandra}
 Banksia.idiogenes
 Banksia.ilicifolia{Holly-Leaved Banksia}
 Banksia.incana{Hoary Banksia}
 Banksia.insulanemorecincta
 Banksia.integrifolia{Coast Banksia}
-Banksia.integrifolia(Roller Coaster)
-Banksia.integrifolia(Sentinel)
 Banksia.ionthocarpa
 Banksia.kippistiana
 Banksia.laevigata{Tennis Ball Banksia}
@@ -111,7 +95,6 @@ Banksia.media{Southern Plains Banksia}
 Banksia.meganotia
 Banksia.meisneri{Meisner's Banksia}
 Banksia.menziesii{Menzies' Banksia}
-Banksia.menziesii(Menzies Dwarf)
 Banksia.micrantha
 Banksia.mimica{Summer Honeypot}
 Banksia.montana{Stirling Range Dryandra}
@@ -130,7 +113,6 @@ Banksia.oligantha{Wagin Banksia}
 Banksia.oreophila{Western Mountain Banksia}
 Banksia.ornata{Desert Banksia}
 Banksia.pallida
-Banksia.paludosa(Little Pal)
 Banksia.paludosa{Marsh Banksia}
 Banksia.parva
 Banksia.pellaeifolia
@@ -196,7 +178,6 @@ Banksia.violacea{Violet Banksia}
 Banksia.viscida
 Banksia.wonganensis
 Banksia.xylothemelia
-Banksia[(Carnarvon Gold)|(Giant Candles)](Yellow Wing)
 Banksia.zygocephala
 Banksia.armata:var.armata
 Banksia.armata:var.ignicida
@@ -224,9 +205,7 @@ Banksia.fraseri:var.crebra
 Banksia.fraseri:var.effusa
 Banksia.fraseri:var.fraseri
 Banksia.fraseri:var.oxycedra
-Banksia.gardneri:var.brevidentata
 Banksia.gardneri:var.gardneri
-Banksia.gardneri:var.hiemalis
 Banksia.incana:var.brachyphylla
 Banksia.incana:var.incana
 Banksia.integrifolia:subsp.compar
@@ -272,11 +251,11 @@ Banksia.sessilis:var.cygnorum
 Banksia.sessilis:var.flabellifolia
 Banksia.sessilis:var.sessilis
 Banksia.sphaerocarpa:var.caesia
-Banksia.sphaerocarpa:var.dolichostyla
 Banksia.sphaerocarpa:var.latifolia
 Banksia.sphaerocarpa:var.pumilio
 Banksia.sphaerocarpa:var.sphaerocarpa
-Banksia.spinulosa:var.collina
+Banksia.spinulosa:var.collina{Hill Banksia}
+Banksia.spinulosa:var.cunninghamii{Cunningham's Banksia}
 Banksia.spinulosa:var.spinulosa
 Banksia.splendida:subsp.macrocarpa
 Banksia.splendida:subsp.splendida
@@ -298,16 +277,15 @@ Banksia[](Port Wine)
 Banksia[](St Pauls)
 Banksia[](Creamed Honey)
 Banksia.spinulosa(Carnarvon Gold)
-Banksia[](Coastal Candles)
-Banksia[](Golden Cascade)
-Banksia[](Schnapper Point)
+Banksia.spinulosa(Coastal Candles)
+Banksia.spinulosa(Golden Cascade)
 Banksia[](Christmas Candles)
 Banksia[](Ruby Clusters)
 Banksia[](Scarlet Honey Possum)
 Banksia.spinulosa:var.spinulosa(Birthday Candles)
 Banksia[(Birthday Candles)](Cherry Candles)
 Banksia.spinulosa(Coastal Cushion)
-Banksia[spinulosa|collina](Stumpy Gold)
+Banksia.spinulosa:var.collina(Stumpy Gold)
 Banksia.spinulosa(Dwarf Red)
 Banksia[spinulosa|ericifolia](Bird Song)
 Banksia.spinulosa(Goldenlighthouse)
@@ -317,3 +295,22 @@ Banksia.spinulosa:var.cunninghamii(Black Magic)
 Banksia.spinulosa:var.cunninghamii(Lemon Glow)
 Banksia.serrata(Pygmy Possum)
 Banksia.serrata(Superman)
+Banksia.canei(Celia Rosser)
+Banksia.coccinea(Waite Crimson)
+Banksia.coccinea(Waite Flame)
+Banksia.ericifolia(Bulli Baby)
+Banksia.ericifolia(Golden Girl)
+Banksia.ericifolia(Kanangra Gold)
+Banksia.ericifolia(Limelight)
+Banksia.ericifolia(Little Eric)
+Banksia.ericifolia(Red Rover)
+Banksia[ericifolia|spinulosa:var.cunninghamii](Giant Candles)
+Banksia.ericifolia(White Candles)
+Banksia[hookeriana|prionotes](Waite Orange)
+Banksia.integrifolia(Roller Coaster)
+Banksia.integrifolia(Sentinel)
+Banksia.menziesii(Menzies Dwarf)
+Banksia.paludosa(Little Pal)
+Banksia[(Carnarvon Gold)|(Giant Candles)](Yellow Wing)
+Banksia.marginata(Minimarg)
+Banksia.spinulosa(Bush Candles)
