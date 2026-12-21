@@ -282,8 +282,11 @@ class SyntaxParser:
             return f"({name})", index
 
         if self.text[index] == "[":
-            base, index, _, _ = self._parse_hybrid(genus, index)
-            return base, index
+            base, index, _, empty_hybrid, sole_cultivar_parent = self._parse_hybrid(genus, index)
+            if empty_hybrid or sole_cultivar_parent:
+                raise ParseError("nested hybrid expression must contain exactly two parents")
+            # Nested parents inherit the outer genus, so drop the genus prefix.
+            return base[len(genus):], index
 
         if self.text[index] == "?":
             return "?", index + 1

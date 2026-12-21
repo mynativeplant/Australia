@@ -4,11 +4,17 @@ DB_DIR ?= db
 DBLOAD_TXT ?= $(DB_DIR)/plant-family.dbload.txt
 DB_FILE ?= $(DB_DIR)/Australia.db
 
-.PHONY: all db dbload module module-install clean
+.PHONY: all db dbload module module-install clean validate test
 
 all: db
 
 db: $(DB_FILE)
+
+validate:
+	$(PYTHON) scripts/validate-syntax.py --root $(ROOT)
+
+test:
+	$(PYTHON) -m unittest discover -s tests
 
 module:
 	$(MAKE) -C module
